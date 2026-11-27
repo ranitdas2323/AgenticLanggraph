@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Other virtual environments
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
